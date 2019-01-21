@@ -18,4 +18,4 @@ By default, the resolution is 640 by 480.
 
 Another special peripheral is `diffdrive` (for now, tank drive is only supported). `diffdrive` represents differential drive on a robot. It's structure is just one variable: `motors`. `motors` has four variables, but you only need to use two: `spark1`, `spark2`, `victor1`, and `victor2`. You have to use a 1 and 2 in order for the diffdrive to compile:
 
-`diffdrive:{motors:{spark1:{port:0},victor2:{port1}}}
+`diffdrive:{motors:{spark1:{port:0},victor2:{port1}}}`
